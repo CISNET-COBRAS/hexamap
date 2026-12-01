@@ -53,12 +53,13 @@ The paper's Figure 1C/D, with the same color limits (0 to 40 deaths per
 100,000) and the paper's jet palette:
 
 ```{r figure-1, fig.height = 6.5, fig.alt = "Lexis diagram and hexamap of drug overdose death rates among white men, ages 15 to 70, 1999 to 2018. Rates rise sharply after 2015, mainly between ages 25 and 55, and are low below age 18."}
-par(mfrow = c(1, 2))
+oldpar <- par(mfrow = c(1, 2))
 lexis_map(overdose_white_men, colorbar_range = c(0, 40), legend = FALSE,
           title_text = "C. Lexis diagram")
 hexamap(overdose_white_men, colorbar_range = c(0, 40),
         scale_units = "Deaths per\n100,000", na_label = "Suppressed",
         title_text = "D. Hexamap")
+par(oldpar)
 ```
 
 Both show the period pattern (the rise since 2015) and the age pattern (low
@@ -70,12 +71,13 @@ The paper compares the men born in 1975 with men aged 25. Both lines span
 exactly 20 years, from 1999 to 2018:
 
 ```{r cohort-1975, fig.height = 6.5, fig.alt = "Lexis diagram and hexamap with the 1975 birth cohort and age 25 highlighted in white. On the Lexis diagram the cohort line is longer and drawn at 45 degrees; on the hexamap both lines have the same length."}
-par(mfrow = c(1, 2))
+oldpar <- par(mfrow = c(1, 2))
 highlight <- list(cohort = 1975, age = 25, col = "white", lwd = 2)
 lexis_map(overdose_white_men, colorbar_range = c(0, 40), legend = FALSE,
           highlight = highlight, title_text = "Lexis diagram")
 hexamap(overdose_white_men, colorbar_range = c(0, 40), legend = FALSE,
         highlight = highlight, title_text = "Hexamap")
+par(oldpar)
 ```
 
 On the Lexis diagram the 1975 cohort line is about 41% longer than the
