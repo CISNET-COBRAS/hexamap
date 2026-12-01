@@ -30,7 +30,7 @@ rates <- simulate_apc(
   cohort_effect = function(c) ifelse(c >= 1955 & c <= 1965, 0.8, 0)
 )
 
-par(mfrow = c(1, 2))
+oldpar <- par(mfrow = c(1, 2))
 lexis_map(rates, title_text = "Lexis diagram", legend = FALSE)
 hexamap(rates, title_text = "Hexamap", scale_units = "Rate per 100,000")
 ```
@@ -38,6 +38,11 @@ hexamap(rates, title_text = "Hexamap", scale_units = "Rate per 100,000")
 ![A Lexis diagram and a hexamap of the same simulated rates. A band of
 high rates for the 1955-1965 birth cohorts runs along the cohort
 diagonal in both.](reference/figures/README-why-1.png)
+
+``` r
+
+par(oldpar)
+```
 
 ## Installation
 

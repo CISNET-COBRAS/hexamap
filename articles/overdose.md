@@ -48,7 +48,7 @@ The paper’s Figure 1C/D, with the same color limits (0 to 40 deaths per
 
 ``` r
 
-par(mfrow = c(1, 2))
+oldpar <- par(mfrow = c(1, 2))
 lexis_map(overdose_white_men, colorbar_range = c(0, 40), legend = FALSE,
           title_text = "C. Lexis diagram")
 hexamap(overdose_white_men, colorbar_range = c(0, 40),
@@ -61,6 +61,11 @@ men, ages 15 to 70, 1999 to 2018. Rates rise sharply after 2015, mainly
 between ages 25 and 55, and are low below age
 18.](overdose_files/figure-html/figure-1-1.png)
 
+``` r
+
+par(oldpar)
+```
+
 Both show the period pattern (the rise since 2015) and the age pattern
 (low rates below age 18). The cohort pattern is easier to follow on the
 hexamap.
@@ -72,7 +77,7 @@ span exactly 20 years, from 1999 to 2018:
 
 ``` r
 
-par(mfrow = c(1, 2))
+oldpar <- par(mfrow = c(1, 2))
 highlight <- list(cohort = 1975, age = 25, col = "white", lwd = 2)
 lexis_map(overdose_white_men, colorbar_range = c(0, 40), legend = FALSE,
           highlight = highlight, title_text = "Lexis diagram")
@@ -84,6 +89,11 @@ hexamap(overdose_white_men, colorbar_range = c(0, 40), legend = FALSE,
 highlighted in white. On the Lexis diagram the cohort line is longer and
 drawn at 45 degrees; on the hexamap both lines have the same
 length.](overdose_files/figure-html/cohort-1975-1.png)
+
+``` r
+
+par(oldpar)
+```
 
 On the Lexis diagram the 1975 cohort line is about 41% longer than the
 age-25 line, so the cohort’s increase seems slower than the increase at

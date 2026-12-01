@@ -31,7 +31,7 @@ below show one cell and its isolines on each grid.
 
 mesh <- matrix(1, nrow = 5, ncol = 5, dimnames = list(1:5, 1:5))
 mesh[3, 3] <- 2
-par(mfrow = c(1, 2))
+oldpar <- par(mfrow = c(1, 2))
 lexis_map(mesh, color_map = c("grey94", "grey60"), hex_border = "white",
           hex_border_width = 2, isoline_interval = 1, legend = FALSE,
           line_color = "grey30", title_text = "Square tiles")
@@ -45,6 +45,11 @@ diagonals and the highlighted cell touches its cohort neighbours only at
 corners. On the hexagonal grid, age, period and cohort isolines meet at
 60 degree angles and the highlighted tile shares an edge with its
 neighbours on every axis.](hexamap_files/figure-html/mesh-1.png)
+
+``` r
+
+par(oldpar)
+```
 
 Each tile is centered at
 
@@ -166,7 +171,7 @@ then shows percentiles on the left.
 
 ``` r
 
-par(mfrow = c(1, 2))
+oldpar <- par(mfrow = c(1, 2))
 hexamap(overdose_white_men, palette = "viridis", colorbar_scale = "log",
         title_text = "viridis, log scale")
 hexamap(overdose_white_men, colorbar_scale = "quantile",
@@ -176,6 +181,11 @@ hexamap(overdose_white_men, colorbar_scale = "quantile",
 ![Two hexamaps of the overdose data, one with the viridis palette on a
 log scale and one with the jet palette on a quantile scale with
 percentiles on the colorbar.](hexamap_files/figure-html/scales-1.png)
+
+``` r
+
+par(oldpar)
+```
 
 For ratios or differences, `midpoint` gives a diverging scale centered
 on a value, with limits symmetric around it. Here, each age’s rate is
@@ -258,7 +268,7 @@ side-by-side comparisons easy:
 
 ``` r
 
-par(mfrow = c(1, 2))
+oldpar <- par(mfrow = c(1, 2))
 lexis_map(overdose_white_men, colorbar_range = c(0, 40), legend = FALSE,
           title_text = "Lexis diagram")
 hexamap(overdose_white_men, colorbar_range = c(0, 40), title_text = "Hexamap")
@@ -266,6 +276,11 @@ hexamap(overdose_white_men, colorbar_range = c(0, 40), title_text = "Hexamap")
 
 ![A Lexis diagram and a hexamap of the overdose data side by
 side.](hexamap_files/figure-html/lexis-1.png)
+
+``` r
+
+par(oldpar)
+```
 
 ## ggplot2
 
