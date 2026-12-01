@@ -1,3 +1,16 @@
+## Resubmission
+
+This is a resubmission. In response to the review of 2026-11-25:
+
+* The vignettes now reset the user's graphical parameters after changing
+  them: every `par(mfrow = ...)` call is saved with `oldpar <- par(...)` and
+  restored with `par(oldpar)` at the end of the chunk (vignettes 'hexamap'
+  and 'overdose'; the helper in 'apc-patterns' already restored them with
+  `on.exit()`). The examples and functions also leave `par()` unchanged:
+  `hexamap()` and the other plotting functions restore it with `on.exit()`,
+  and the `lexis_map()` example restores it with `par(op)`. The package
+  does not change `options()` or the working directory.
+
 ## Submission
 
 This is a new submission. 'hexamap' implements the hexamap method for
