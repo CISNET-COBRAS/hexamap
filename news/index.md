@@ -1,5 +1,7 @@
 # Changelog
 
+## hexamap (development version)
+
 ## hexamap 1.0.0
 
 CRAN release: 2026-12-29
