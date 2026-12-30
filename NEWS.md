@@ -1,3 +1,5 @@
+# hexamap (development version)
+
 # hexamap 1.0.0
 
 First CRAN release.
