@@ -14,7 +14,7 @@
 ## Citation
 
 Source:
-[`inst/CITATION`](https://github.com/CISNET-COBRAS/hexamap/blob/main/inst/CITATION)
+[`inst/CITATION`](https://github.com/CISNET-COBRAS/hexamap/blob/v1.0.0/inst/CITATION)
 
 Jalal H, Burke DS. Hexamaps for age-period-cohort data visualization and
 implementation in R. Epidemiology. 2020;31(6):e47-e49.

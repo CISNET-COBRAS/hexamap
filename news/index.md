@@ -2,6 +2,8 @@
 
 ## hexamap 1.0.0
 
+CRAN release: 2026-12-29
+
 First CRAN release.
 
 - [`hexamap()`](https://cisnet-cobras.github.io/hexamap/reference/hexamap.md)
